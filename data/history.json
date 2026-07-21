@@ -1,0 +1,37 @@
+{
+  "uploads": [
+    {
+      "id": "668fbfb3",
+      "filename": "Dataset for Data Analytics (2).xlsx",
+      "original_name": "Dataset for Data Analytics (2).xlsx",
+      "rows": 1200,
+      "cols": 14,
+      "missing_pct": 1.84,
+      "quality_score": 97.2,
+      "file_size_kb": 105.22,
+      "timestamp": "2026-07-21 18:52:39"
+    },
+    {
+      "id": "abda252d",
+      "filename": "Dataset for Data Analytics (2).xlsx",
+      "original_name": "Dataset for Data Analytics (2).xlsx",
+      "rows": 1200,
+      "cols": 14,
+      "missing_pct": 1.84,
+      "quality_score": 97.2,
+      "file_size_kb": 105.22,
+      "timestamp": "2026-07-21 18:58:58"
+    },
+    {
+      "id": "60124f39",
+      "filename": "Dataset for Data Analytics (2).xlsx",
+      "original_name": "Dataset for Data Analytics (2).xlsx",
+      "rows": 1200,
+      "cols": 14,
+      "missing_pct": 1.84,
+      "quality_score": 97.2,
+      "file_size_kb": 105.22,
+      "timestamp": "2026-07-21 19:08:20"
+    }
+  ]
+}
